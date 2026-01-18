@@ -1,0 +1,11 @@
+C:\Users\ASUS\Desktop\Sadık Turan\SatrancOyunu\obj\Debug\SatrancOyunu.csproj.AssemblyReference.cache
+C:\Users\ASUS\Desktop\Sadık Turan\SatrancOyunu\obj\Debug\SatrancOyunu.Form1.resources
+C:\Users\ASUS\Desktop\Sadık Turan\SatrancOyunu\obj\Debug\SatrancOyunu.Properties.Resources.resources
+C:\Users\ASUS\Desktop\Sadık Turan\SatrancOyunu\obj\Debug\SatrancOyunu.csproj.GenerateResource.cache
+C:\Users\ASUS\Desktop\Sadık Turan\SatrancOyunu\obj\Debug\SatrancOyunu.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\Sadık Turan\SatrancOyunu\bin\Debug\SatrancOyunu.exe.config
+C:\Users\ASUS\Desktop\Sadık Turan\SatrancOyunu\bin\Debug\SatrancOyunu.exe
+C:\Users\ASUS\Desktop\Sadık Turan\SatrancOyunu\bin\Debug\SatrancOyunu.pdb
+C:\Users\ASUS\Desktop\Sadık Turan\SatrancOyunu\obj\Debug\SatrancOyunu.exe
+C:\Users\ASUS\Desktop\Sadık Turan\SatrancOyunu\obj\Debug\SatrancOyunu.pdb
+C:\Users\ASUS\Desktop\Sadık Turan\SatrancOyunu\obj\Debug\SatrancOyunu.exe.config
